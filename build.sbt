@@ -14,6 +14,7 @@ lazy val microservice = Project("digital-post-frontend", file("."))
     scalacOptions += "-Wconf:src=routes/.*:s",
     scalacOptions += "-Wconf:msg=unused import&src=html/.*:s",
     pipelineStages := Seq(gzip),
+    PlayKeys.playDefaultPort := 10090,
   )
   .settings(CodeCoverageSettings.settings: _*)
 
